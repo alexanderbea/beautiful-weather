@@ -271,3 +271,7 @@ body[data-playback='playing'] .overlay__date::after { opacity: 1; transform: sca
 .celestial-selection.is-instant * { animation: none !important; }
 .celestial-selection.is-instant.is-breathing .selection-breath { opacity: 0.4; }
 body[data-desk='on'] .overlay__hint { visibility: hidden; }
+
+/* One quiet line under the bottom controls. */
+.page-footer { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(1px, env(safe-area-inset-bottom)); font-size: 12px; line-height: 1; white-space: nowrap; color: var(--fg-dim); text-shadow: var(--shadow); pointer-events: none; user-select: none; }
+body[data-desk='on'] .page-footer { visibility: hidden; }
